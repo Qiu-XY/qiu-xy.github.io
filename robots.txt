@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qiu-xy.github.io/sitemap.xml
