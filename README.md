@@ -9,9 +9,9 @@
 | 文件 | 管什么 |
 | --- | --- |
 | `index.html` | 全部可见内容：姓名、简介、新闻、论文、荣誉、活动、教育、联系、页脚 |
-| `styles.css` | 颜色、字体、栏宽、手机布局、照片不裁剪、放大查看器 |
-| `site.js` | 深浅色切换、论文 All / First author 筛选、照片放大缩小复位 |
-| `assets/portrait.jpg` | 首页照片和点击后的大图，两处用的是同一张 |
+| `styles.css` | 颜色、字体、栏宽、手机布局、照片不裁剪 |
+| `site.js` | 深浅色切换、论文 All / First author 筛选 |
+| `assets/portrait.jpg` | 首页照片 |
 | `assets/favicon.svg` | 浏览器标签图标 |
 | `assets/*.woff2` | 页面自带字体。Inter 用于导航和标题，Newsreader 用于正文 |
 | `robots.txt`、`sitemap.xml` | 搜索引擎。网址不变就不用改 |
@@ -35,7 +35,7 @@
 | Activities | `id="activities"` | 第 14 行。每个活动一个 `<li>` |
 | Education | `id="education"` | 第 15 行。博士、本科各一条 |
 | Contact | `id="contact"` | 第 16 行。求职短句、邮箱、Scholar、GitHub |
-| 照片查看器与页脚 | `id="photo-dialog"`、`<footer>` | 第 17 行。查看器标题，以及页脚署名和模板来源 |
+| 页脚 | `<footer>` | 第 17 行。署名和模板来源 |
 
 李硕老师只写姓名，不要加主页链接。
 
@@ -77,9 +77,7 @@
 
 ### 照片
 
-替换 `assets/portrait.jpg`，文件名保持不变。首页第 9 行和查看器第 17 行各有一张，`width`、`height` 都是 `2838` 和 `2832`。换了不同比例的照片时，这两处尺寸，以及 `site.js` 第 36 行的 `2838 / 2832`，改成新图的宽高。页面用 `object-fit: contain` 完整显示，不要改回裁剪。
-
-放大、缩小、Fit 和关闭在 `site.js` 第 28–57 行，样式在 `styles.css` 的 `#photo-dialog`。
+替换 `assets/portrait.jpg`，文件名保持不变。首页第 9 行图片的 `width`、`height` 目前是 `2838` 和 `2832`。换了不同比例的照片时，把这两个数改成新图的宽高。页面用 `object-fit: contain` 完整显示，不要改回裁剪。照片不能点击放大。
 
 ## 只改样子、不改内容
 
